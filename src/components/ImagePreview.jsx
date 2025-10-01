@@ -2,10 +2,10 @@ import Loading from "./Loader";
 
 const ImagePreview = (props) => {
     return (
-        <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-4xl">
+        <div className="opacity-90 mt-8 grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-4xl">
             {/* Original Image */}
             <div className="bg-white shadow-lg rounded-xl overflow-hidden">
-                <h2 className="text-xl font-semibold text-center bg-gray-800 text-white py-2">
+                <h2 className="text-xl font-semibold text-center bg-white text-black py-2">
                     Original Image
                 </h2>
 
@@ -24,7 +24,7 @@ const ImagePreview = (props) => {
 
             {/* Enhanced Image Image */}
             <div className="bg-white shadow-lg rounded-xl overflow-hidden">
-                <h2 className="text-xl font-semibold text-center bg-red-900 text-white py-2">
+                <h2 className="text-xl font-semibold text-center bg-black  text-white py-2">
                     Enhanced Image
                 </h2>
 
